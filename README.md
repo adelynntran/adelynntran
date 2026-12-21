@@ -32,8 +32,6 @@ Curiosity installed. Learning never stops. 🚀
 ```
 
 ---
-
-- 🔭 Currently building [itergo](https://github.com/adelynntran/itergo) — a group travel planning app with Next.js, PostgreSQL, and REST APIs
 - 🤝 Collaborating on [Converge](https://github.com/faizm10/challenges-map) — a real-time multiplayer challenge platform
 
 ---
