@@ -15,20 +15,8 @@
 ```bash
 > whoami
 Adelynn, a curious CS student @ YorkU,
-passionate about machine learning, AI, robotics, and earl grey tea.
+passionate about machine learning, AI, computer vision, robotics, and london fog.
 
-
-> echo "Thinks in code, dreams in AI, and cries in semicolons;"
-Thinks in code, dreams in AI, and cries in semicolons;
-
-> cat passions.txt
-Exploring AI, building with Pi, and crashing over {curly brackets} — 
-just a YorkU CS major thing 💻🥧
-Fueled by "how"s, "why"s, and a suspicious amount of Raspberry Pi. 👀
-Robotics, AI, caffeine, and chaotic ideas. That's the repo. 😌
-
-> sudo apt-get install curiosity --yes
-Curiosity installed. Learning never stops. 🚀
 ```
 
 ---
