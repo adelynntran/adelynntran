@@ -20,7 +20,8 @@ passionate about machine learning, AI, computer vision, robotics, and london fog
 ```
 
 ---
-- 🤝 Collaborating on [Converge](https://github.com/faizm10/challenges-map) — a real-time multiplayer challenge platform
+- Building [Percy](https://github.com/adelynntran/percy) - a Robot arm in learning
+- Collaborating on [Converge](https://github.com/faizm10/challenges-map) - a real-time multiplayer challenge platform
 
 ---
 
