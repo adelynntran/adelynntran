@@ -28,10 +28,3 @@ passionate about machine learning, AI, computer vision, robotics, and london fog
 ### Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adelynntran810)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=yellow)](https://www.leetcode.com/adelynntran)
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,css,git,html,java,js,nodejs,postman,py,react,nextjs,postgres,tailwind,ts&perline=15" />
-  </a>
-</p>
